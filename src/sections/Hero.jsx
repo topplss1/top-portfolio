@@ -26,11 +26,13 @@ const skills = [
     "GitHub Actions",
 ];
 export const Hero = () => {
+    const baseUrl = import.meta.env.BASE_URL;
+
     return (
         <section className="relative min-h-screen flex items-center overflow-hidden">
             <div className="absolute inset-0">
                 <img
-                    src="/hero-bg.jpg"
+                    src={`${baseUrl}hero-bg.jpg`}
                     alt="Hero image"
                     className="w-full h-full object-cover opacity-40"
                 />
@@ -117,7 +119,7 @@ export const Hero = () => {
 
                             <div className="relative glass rounded-3xl p-2 glow-border">
                                 <img
-                                    src="/profile-photo.jpg"
+                                    src={`${baseUrl}profile-photo.jpg`}
                                     alt="Phetsila VONGSA"
                                     className="w-full aspect-[4/5] object-cover rounded-2xl"
                                 />
